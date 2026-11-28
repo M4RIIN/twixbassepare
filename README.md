@@ -20,6 +20,10 @@ npm run preview
 
 Publier le contenu de `dist/` sur un hébergement statique. L’archive de livraison contient déjà ce dossier compilé.
 
+## GitHub Pages
+
+Le workflow `.github/workflows/pages.yml` compile le site et le publie à chaque push sur `main`. Activer une fois : Settings → Pages → Source : « GitHub Actions ».
+
 ## Contenus
 
 Les projets, références et coordonnées sont dans `src/content.js`. Les vignettes, le portrait, le monogramme et l’image d’ouverture ont été extraits de la maquette fournie. Les fichiers vidéo et les témoignages définitifs pourront être ajoutés à réception. Les licences des polices sont dans `public/assets/licences/`.
